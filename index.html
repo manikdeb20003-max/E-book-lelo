@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyom Publishers Ebook Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Priyom Publishers Ebook Store</h1>
+        <p>Discover and purchase professional ebooks.</p>
+    </header>
+    
+    <main>
+        <section id="products">
+            <h2>Our Ebooks</h2>
+            <div class="product-grid">
+                <!-- First Ebook -->
+                <div class="product">
+                    <img src="A_digital_eBook_cover_titled_How_to_GET_a_GF_in_7.png" alt="GET A GF IN JUST 7 DAYS Thumbnail">
+                    <h3>GET A GF IN JUST 7 DAYS</h3>
+                    <p>A guide to finding love quickly and effectively.</p>
+                    <p class="price">109₹</p>
+                    <button class="buy-btn" data-name="GET A GF IN JUST 7 DAYS" data-price="109₹">Buy Now</button>
+                </div>
+                <!-- Upcoming Ebooks -->
+                <div class="product">
+                    <img src="upcoming-thumbnail.jpg" alt="Upcoming Ebook Thumbnail">
+                    <h3>Upcoming Ebook 1</h3>
+                    <p>Coming soon! Stay tuned for more titles.</p>
+                    <p class="price">TBA</p>
+                    <button class="buy-btn" disabled>Coming Soon</button>
+                </div>
+                <div class="product">
+                    <img src="upcoming-thumbnail.jpg" alt="Upcoming Ebook Thumbnail">
+                    <h3>Upcoming Ebook 2</h3>
+                    <p>Coming soon! Stay tuned for more titles.</p>
+                    <p class="price">TBA</p>
+                    <button class="buy-btn" disabled>Coming Soon</button>
+                </div>
+                <!-- Add more upcoming as needed -->
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Priyom Publishers. All rights reserved.</p>
+        <form action="https://formspree.io/f/xpqjzadb" method="POST">
+            <label for="email">Contact Us:</label>
+            <input type="email" name="email" placeholder="Your email" required>
+            <textarea name="message" placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
